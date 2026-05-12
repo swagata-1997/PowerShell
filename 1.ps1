@@ -1,0 +1,1 @@
+get-service | where-object{$psitem.name -eq "Spooler"}
